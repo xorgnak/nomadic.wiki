@@ -1,1 +1,1 @@
-Welcome to the nomadic wiki!
+[https://img.shields.io/badge/nomadic-projects-green]()
